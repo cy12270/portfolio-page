@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "project-1-card",
+      "description": "Abstract project image 1",
+      "imageUrl": "https://images.unsplash.com/photo-1583508915901-b5f84c1dcde1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx3ZWIlMjBkZXZlbG9wbWVudHxlbnwwfHx8fDE3NjQ1MjIyMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "web development"
+    },
+    {
+      "id": "project-2-card",
+      "description": "Abstract project image 2",
+      "imageUrl": "https://images.unsplash.com/photo-1546980129-6d518dbb51b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMGNvZGV8ZW58MHx8fHwxNzY0NTk0ODE3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract code"
+    },
+    {
+      "id": "project-3-card",
+      "description": "Abstract project image 3",
+      "imageUrl": "https://images.unsplash.com/photo-1613441583994-7080eafd6e6b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0ZWNoJTIwc2NyZWVufGVufDB8fHx8MTc2NDYwNDU0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech screen"
+    },
+    {
+      "id": "project-1-ss-1",
+      "description": "Project 1 screenshot 1",
+      "imageUrl": "https://images.unsplash.com/photo-1635183607544-bf69187cc310?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxkYXNoYm9hcmQlMjB1aXxlbnwwfHx8fDE3NjQ1Mjg4MjB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dashboard ui"
+    },
+    {
+      "id": "project-1-ss-2",
+      "description": "Project 1 screenshot 2",
+      "imageUrl": "https://images.unsplash.com/photo-1748439146117-31978164865d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhbmFseXRpY3MlMjBjaGFydHxlbnwwfHx8fDE3NjQ1NDY2NTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "analytics chart"
+    },
+    {
+      "id": "project-1-ss-3",
+      "description": "Project 1 screenshot 3",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx1c2VyJTIwcHJvZmlsZXxlbnwwfHx8fDE3NjQ1NjE4MTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "user profile"
+    },
+    {
+      "id": "project-2-ss-1",
+      "description": "Project 2 screenshot 1",
+      "imageUrl": "https://images.unsplash.com/photo-1700845299121-f5530c510f0e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlY29tbWVyY2UlMjBsYW5kaW5nfGVufDB8fHx8MTc2NDYwNDU0MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ecommerce landing"
+    },
+    {
+      "id": "project-2-ss-2",
+      "description": "Project 2 screenshot 2",
+      "imageUrl": "https://images.unsplash.com/photo-1588511986632-592db3d6c81f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJvZHVjdCUyMHBhZ2V8ZW58MHx8fHwxNzY0NTkzNzcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "product page"
+    },
+    {
+      "id": "project-2-ss-3",
+      "description": "Project 2 screenshot 3",
+      "imageUrl": "https://images.unsplash.com/photo-1664455340023-214c33a9d0bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzaG9wcGluZyUyMGNhcnR8ZW58MHx8fHwxNzY0NTcxNzU1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "shopping cart"
+    },
+    {
+      "id": "project-3-ss-1",
+      "description": "Project 3 screenshot 1",
+      "imageUrl": "https://images.unsplash.com/photo-1601972599720-36938d4ecd31?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9iaWxlJTIwYXBwfGVufDB8fHx8MTc2NDUyNzQwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile app"
+    },
+    {
+      "id": "project-3-ss-2",
+      "description": "Project 3 screenshot 2",
+      "imageUrl": "https://images.unsplash.com/photo-1762330474207-ae7280bdef66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsb2dpbiUyMHNjcmVlbnxlbnwwfHx8fDE3NjQ2MDQ1NDB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "login screen"
+    },
+    {
+      "id": "project-3-ss-3",
+      "description": "Project 3 screenshot 3",
+      "imageUrl": "https://images.unsplash.com/photo-1756723902445-fa875e3764f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzZXR0aW5ncyUyMGludGVyZmFjZXxlbnwwfHx8fDE3NjQ1Mjk0OTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "settings interface"
+    }
+  ]
 }
